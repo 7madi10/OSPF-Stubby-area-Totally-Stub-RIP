@@ -35,39 +35,7 @@ A Cisco Packet Tracer lab that connects a **RIPv2 domain** and a **multi-area OS
 
 *(Screenshot from Cisco Packet Tracer. The text diagram below shows the same router-level topology.)*
 
-The lab uses **Cisco 2911 routers**, connected by serial links, and one **2960-24TT switch with one PC** on each LAN. The drawing groups the routers by routing domain: **RIP** on the right, **OSPF area 0** at the top, **area 1 (stub)** on the left and **area 2 (totally stubby)** in the middle.
-
-```mermaid
-graph LR
-    subgraph RIP["RIPv2 Domain"]
-        R2["R2<br/>LAN 192.168.100.0/24"]
-        R3["R3<br/>LAN 192.168.102.0/24"]
-        R1["R1"]
-    end
-
-    subgraph A0["OSPF Area 0 (Backbone)"]
-        R4["R4 (ASBR)"]
-    end
-
-    subgraph A2["OSPF Area 2 (Totally Stubby)"]
-        R6["R6<br/>LANs 192.168.1-3.0/24"]
-    end
-
-    subgraph A1["OSPF Area 1 (Stub)"]
-        R8["R8<br/>LANs 172.16.1-3.0/24"]
-    end
-
-    R5["R5 (ABR)"]
-    R7["R7 (ABR)"]
-
-    R2 ---|"192.168.101.0/24"| R1
-    R3 ---|"192.168.103.0/24"| R1
-    R1 ---|"192.168.104.0/24"| R4
-    R4 ---|"10.10.9.0/24"| R5
-    R5 ---|"10.10.10.0/24"| R6
-    R4 ---|"10.10.8.0/24"| R7
-    R7 ---|"10.10.7.0/24"| R8
-```
+The lab uses **Cisco 2911 routers**, connected by serial links, and one **2960-24TT switch with one PC** on each LAN. The drawing groups the routers by routing domain: **RIP** on the right, **OSPF area 0** at the top, **area 1 (stub)** on the left and **area 2 (totally stubby)** in the middle
 
 ## Device Roles
 
