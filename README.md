@@ -9,7 +9,7 @@ A Cisco Packet Tracer lab that connects a **RIPv2 domain** and a **multi-area OS
 
 ## Table of Contents
 1. [Lab Objectives](#lab-objectives)
-2. [Network Topology](#network-topology)
+2. [image](#image)
 3. [Device Roles](#device-roles)
 4. [IP Addressing Plan](#ip-addressing-plan)
 5. [Design Overview](#design-overview)
