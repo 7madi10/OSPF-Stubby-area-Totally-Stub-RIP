@@ -31,7 +31,7 @@ A Cisco Packet Tracer lab that connects a **RIPv2 domain** and a **multi-area OS
 
 ## Network Topology
 
-![Network Topology](images/topology.png)
+![image](image.png)
 
 *(Screenshot from Cisco Packet Tracer. The text diagram below shows the same router-level topology.)*
 
