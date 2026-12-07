@@ -22,9 +22,3 @@ This project presents a simulated enterprise network topology in **Cisco Packet 
 ## 📂 Configurations & Lab Files
 * **Full Device Configurations:** If you want to check the detailed CLI configurations for all routers, you can view them in the separate configuration file here: 👉 [config](./config.txt)
 * **Packet Tracer File:** The `.pkt` simulation file is hosted separately outside this repository.
-
----
-
-## 📂 Configurations & Lab Files
-* **Full Device Configurations:** If you want to check the detailed CLI configurations for all routers, you can view them in the separate configuration file here: 👉 [config](./config.txt)
-* **Packet Tracer File:** The `.pkt` simulation file is hosted separately outside this repository.
